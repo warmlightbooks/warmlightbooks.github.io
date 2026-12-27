@@ -2,10 +2,187 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Warm Light Books</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warm Light Books — Bring Joy to Children</title>
+  <style>
+    :root {
+      --bg: #fdf8f2;
+      --card: #ffffff;
+      --text: #3d2c24;
+      --muted: #7a6256;
+      --accent: #e07a3f;
+      --accent-soft: #f7e4d4;
+      --border: #efe3d6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1.5rem 2.5rem;
+      background: radial-gradient(circle at top, #fff6eb 0%, var(--bg) 75%);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: normal;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.6rem;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 4px 20px rgba(61, 44, 36, 0.04);
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: normal;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .book-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem;
+      margin-top: 1rem;
+    }
+
+    .book-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 0.25rem;
+    }
+
+    .book-author {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.65rem 1.25rem;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .btn.coming-soon {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      pointer-events: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1.5rem 0 1rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
-  <h1>Warm Light Books</h1>
-  <p>Site is live and working.</p>
+  <div class="container">
+    <header>
+      <div class="badge">Children's Books &amp; Coloring</div>
+      <h1>Warm Light Books</h1>
+      <p class="tagline">Bring Joy to Children</p>
+    </header>
+
+    <section>
+      <h2>Our Story</h2>
+      <p>
+        Warm Light Books creates cozy, joyful coloring books and illustrated stories designed to spark imagination, kindness, and wonder in young minds.
+      </p>
+      <p>
+        Written and created by <strong>Arthur Solis</strong>, every page is crafted to celebrate the simple beauty and warmth of childhood.
+      </p>
+    </section>
+
+    <section>
+      <h2>Books</h2>
+      <div class="book-card">
+        <div class="book-title">Cozy Days During Christmas</div>
+        <div class="book-author">By Arthur Solis &bull; Children's Coloring Book</div>
+        <p>
+          Step into the warmth and magic of the holiday season with festive winter scenes and joyful illustrations made for young artists.
+        </p>
+        <a href="#" class="btn coming-soon">Coming Soon on Amazon</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Contact: <a href="mailto:warmlightbooks@gmail.com">warmlightbooks@gmail.com</a></p>
+      <p>&copy; 2026 Warm Light Books. All rights reserved.</p>
+    </footer>
+  </div>
 </body>
 </html>
